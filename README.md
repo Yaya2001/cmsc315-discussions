@@ -34,3 +34,30 @@ Your reflection should be approximately 150–200 words and address the followin
 1. What concepts or skills did you learn while completing this assignment?
 2. What challenges did you encounter, and how did you overcome them?
 3. Explain the differences between stacks and queues as this relates to real-world applications.
+## Implementation Documentation
+
+### Project Overview
+
+For this project, I created a cybersecurity support desk simulation using Python stacks and queues. The program demonstrated how different data structures could be used to organize support tickets and security actions.
+
+### Stack Implementation
+
+I used a Python list to implement a stack. The stack followed Last In, First Out (LIFO), meaning the most recent action was removed first. I implemented the push, pop, peek, and is_empty methods.
+
+### Queue Implementation
+
+I used Python's deque collection to implement a queue. The queue followed First In, First Out (FIFO), meaning the first support ticket received was processed first. I implemented the enqueue, dequeue, front, and is_empty methods.
+
+### Error Handling and Testing
+
+I tested the program using four values in each data structure. I also included tests for empty stacks, empty queues, and single-item structures. Empty operations returned helpful messages instead of causing the program to crash.
+
+The program completed successfully with return code 0.
+
+### Memory Usage
+
+Both the stack and queue required additional memory as more items were added. Their storage requirements grew approximately linearly, or O(n), with the number of items stored. Adding and removing items from the ends used by these implementations generally took O(1) time.
+
+### Lessons Learned
+
+This assignment helped me understand the differences between stacks and queues and how they are used in real-world systems. I learned that stacks are useful for undo operations, while queues are useful for processing tasks in the order they arrive. I also learned how handling empty structures can make programs more reliable.
